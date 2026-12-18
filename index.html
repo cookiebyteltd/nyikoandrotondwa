@@ -209,7 +209,7 @@ details:not([open]) .whenOpen{display:none;}
       <h1 style="margin: 0; font-family: 'Bodoni Moda', Georgia, serif; font-style: italic; font-weight: 400; font-size: clamp(48px, 12vw, 72px); line-height: 1; color: #4A0D1C">Nyiko</h1>
       <p style="margin: -2px 0 0; font-family: 'Bodoni Moda', Georgia, serif; font-size: 26px; letter-spacing: 0.04em; color: #4A0D1C">Mzimba</p>
       <p style="margin: -4px 0 0; font-family: 'Marcellus SC', Georgia, serif; letter-spacing: 0.2em; font-size: 13px; color: #7A1A31">Fortunate</p>
-      <span style="font-family: 'Pinyon Script', cursive; font-size: 40px; line-height: 1; color: #B89870">&amp;</span>
+      <span style="display: block; margin: 14px 0 10px; font-family: 'Bodoni Moda', Georgia, serif; font-style: italic; font-size: 52px; line-height: 1.1; color: #7A1A31">&amp;</span>
       <p style="margin: 0; font-family: 'Bodoni Moda', Georgia, serif; font-style: italic; font-weight: 400; font-size: clamp(48px, 12vw, 72px); line-height: 1; color: #4A0D1C">Rotondwa</p>
       <p style="margin: -2px 0 0; font-family: 'Bodoni Moda', Georgia, serif; font-size: 26px; letter-spacing: 0.04em; color: #4A0D1C">Sitabule</p>
       <p style="margin: -4px 0 0; font-family: 'Marcellus SC', Georgia, serif; letter-spacing: 0.2em; font-size: 13px; color: #7A1A31">Dr Blessing</p>
@@ -301,9 +301,9 @@ details:not([open]) .whenOpen{display:none;}
             <label for="rsvpGuests" style="font-family: 'Marcellus SC', Georgia, serif; letter-spacing: 0.14em; font-size: 14px; color: #4A0D1C">Coming with your spouse? (married guests only)</label>
             <select id="rsvpGuests" style="font: inherit; padding: 13px 14px; border: 1px solid #C2A888; border-radius: 3px; background: #F1E6D2; color: #2A0A12"><option>No, just me</option><option>Yes, me + my spouse</option><option hidden="hidden">N/A</option></select>
           </div>
-          <div id="spouseNameBox" style="display: flex; flex-direction: column; gap: 6px">
+          <div id="spouseNameBox" style="display: none; flex-direction: column; gap: 6px">
             <label for="rsvpGuestName" style="font-family: 'Marcellus SC', Georgia, serif; letter-spacing: 0.14em; font-size: 14px; color: #4A0D1C">Your spouse&#8217;s name</label>
-            <input id="rsvpGuestName" type="text" placeholder="Leave blank if coming alone" style="font: inherit; padding: 13px 14px; border: 1px solid #C2A888; border-radius: 3px; background: #F1E6D2; color: #2A0A12">
+            <input id="rsvpGuestName" type="text" placeholder="e.g. Lerato Ndlovu" style="font: inherit; padding: 13px 14px; border: 1px solid #C2A888; border-radius: 3px; background: #F1E6D2; color: #2A0A12">
           </div>
           <div style="display: flex; flex-direction: column; gap: 6px">
             <label for="rsvpNote" style="font-family: 'Marcellus SC', Georgia, serif; letter-spacing: 0.14em; font-size: 14px; color: #4A0D1C">A note for the couple (optional)</label>
@@ -312,11 +312,11 @@ details:not([open]) .whenOpen{display:none;}
           <p id="rsvpError" role="alert" style="margin: 0; font-size: 14px; color: #7A1A31; min-height: 1px"></p>
           <p id="rsvpDone" role="status" style="display: none; margin: 0; padding: 14px 16px; border-radius: 8px; background: #E6D5B8; color: #4A0D1C; text-align: center; font-size: 15px"></p>
           <a id="rsvpSend" href="#rsvpForm" style="display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-height: 52px; border-radius: 999px; background: #7A1A31; color: #E8D7BA; text-decoration: none; font-family: 'Marcellus SC', Georgia, serif; letter-spacing: 0.2em; font-size: 15px"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#E8D7BA" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5.5" width="18" height="13" rx="2"></rect><path d="M3.5 7l8.5 6.5L20.5 7"></path></svg>Send my RSVP</a>
-          <p style="margin: -4px 0 0; font-size: 13px; color: #5A3A40; text-align: center"><span id="rsvpHow">Your RSVP goes straight to the couple. The contacts below can help with any questions.</span></p>
+          <p style="margin: -4px 0 0; font-size: 13px; color: #5A3A40; text-align: center"><span id="rsvpHow">Tap the button to send your RSVP straight to the couple.</span></p>
         </form>
 
         <div style="width: 60%; height: 1px; background: #D8C3A0; margin: 14px 0 4px"></div>
-        <p style="margin: 0; font-family: 'Marcellus SC', Georgia, serif; letter-spacing: 0.2em; font-size: 13px; color: #4A0D1C">RSVP contacts</p>
+        <p style="margin: 0; font-family: 'Marcellus SC', Georgia, serif; letter-spacing: 0.2em; font-size: 13px; color: #4A0D1C">For more information, please contact</p>
         <div style="width: 100%; display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 8px">
           <div style="display: flex; flex-direction: column; align-items: center; gap: 2px"><span style="font-family: 'Marcellus SC', Georgia, serif; letter-spacing: 0.14em; font-size: 12px; color: #7A1A31">Mzimba family</span><span style="font-family: 'Pinyon Script', cursive; font-size: 30px; line-height: 1.2; color: #4A0D1C">Ses Vutomi</span><a href="tel:+27796256919" style="display: inline-flex; align-items: center; min-height: 44px; font-size: 15px; letter-spacing: 0.04em; color: #7A1A31">079 625 6919</a></div>
           <div style="display: flex; flex-direction: column; align-items: center; gap: 2px"><span style="font-family: 'Marcellus SC', Georgia, serif; letter-spacing: 0.14em; font-size: 12px; color: #7A1A31">Sitabule family</span><span style="font-family: 'Pinyon Script', cursive; font-size: 30px; line-height: 1.2; color: #4A0D1C">Daddy Reginald</span><a href="tel:+27828455002" style="display: inline-flex; align-items: center; min-height: 44px; font-size: 15px; letter-spacing: 0.04em; color: #7A1A31">082 845 5002</a></div>
@@ -609,11 +609,14 @@ document.querySelectorAll('form').forEach(function(f){f.addEventListener('submit
   function syncSpouse(){
     var declined=attend.value.indexOf('declines')>-1;
     if(declined){spouse.value='N/A'; spouse.disabled=true; if(nameBox) nameBox.style.display='none'; el('rsvpGuestName').value='';}
-    else{ if(spouse.value==='N/A') spouse.value='No, just me'; spouse.disabled=false; if(nameBox) nameBox.style.display='flex';}
+    else{ if(spouse.value==='N/A') spouse.value='No, just me'; spouse.disabled=false;
+      var withSpouse=spouse.value.indexOf('+')>-1;
+      if(nameBox) nameBox.style.display=withSpouse?'flex':'none';
+      if(!withSpouse) el('rsvpGuestName').value='';}
   }
-  attend.addEventListener('change',syncSpouse); syncSpouse();
+  attend.addEventListener('change',syncSpouse); spouse.addEventListener('change',syncSpouse); syncSpouse();
   if(SHEET_URL||FORM_EMAIL){
-    var how=el('rsvpHow'); if(how) how.textContent='Your RSVP goes straight to the couple. The contacts below can help with any questions.';
+    var how=el('rsvpHow'); if(how) how.textContent='Tap the button to send your RSVP straight to the couple.';
     send.lastChild.textContent='Send my RSVP';
   }
   send.addEventListener('click',function(e){
