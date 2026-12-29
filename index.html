@@ -231,7 +231,7 @@ details:not([open]) .whenOpen{display:none;}
         <div style="width: 100%; display: flex; flex-direction: column">
           <div style="display: grid; grid-template-columns: 40px 1fr; gap: 14px; align-items: start; padding: 16px 0; border-top: 1px solid #D8C3A0; text-align: left">
             <svg aria-hidden="true" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#7A1A31" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="1.5"></rect><path d="M3 10h18M8 3v4M16 3v4"></path></svg>
-            <div><p style="margin: 0; font-family: 'Marcellus SC', Georgia, serif; letter-spacing: 0.16em; font-size: 13px; color: #7A1A31">Date &amp; time</p><p style="margin: 0; color: #3E2A2E">Saturday, 20 March 2027 &#183; <strong style="font-weight: 500">10:00</strong></p></div>
+            <div><p style="margin: 0; font-family: 'Marcellus SC', Georgia, serif; letter-spacing: 0.16em; font-size: 13px; color: #7A1A31">Date &amp; time</p><p style="margin: 0; color: #3E2A2E">Saturday, 20 March 2027 &#183; <strong style="font-weight: 500">10:00</strong></p><div class="calLinks" style="display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px"><a href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Nyiko+%26+Rotondwa%27s+traditional+wedding&amp;dates=20270320T080000Z%2F20270320T150000Z&amp;details=Venda+meets+Tsonga+traditional+wedding.+Please+arrive+at+10%3A00.+The+full+programme+will+be+shared+after+20+February+2027.+Enquiries%3A+nyikoandrotondwa%40gmail.com&amp;location=Thulamahashe+Community+Hall%2C+Thulamahashe%2C+Mpumalanga&amp;ctz=Africa%2FJohannesburg" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; gap: 6px; min-height: 40px; padding: 0 14px; border: 1px solid #B89870; border-radius: 999px; color: #7A1A31; text-decoration: none; font-family: 'Marcellus SC', Georgia, serif; letter-spacing: 0.1em; font-size: 12px; background: #F6EBD9">+ Google Calendar</a><a href="data:text/calendar;charset=utf-8,BEGIN%3AVCALENDAR%0D%0AVERSION%3A2.0%0D%0APRODID%3A-//Nyiko%20and%20Rotondwa//Wedding//EN%0D%0ACALSCALE%3AGREGORIAN%0D%0AMETHOD%3APUBLISH%0D%0ABEGIN%3AVEVENT%0D%0AUID%3Anyiko-rotondwa-20270320%40cookiebyteltd.github.io%0D%0ADTSTAMP%3A20261228T120000Z%0D%0ADTSTART%3A20270320T080000Z%0D%0ADTEND%3A20270320T150000Z%0D%0ASUMMARY%3ANyiko%20%26%20Rotondwa%27s%20traditional%20wedding%0D%0ALOCATION%3AThulamahashe%20Community%20Hall%5C%2C%20Thulamahashe%5C%2C%20Mpumalanga%0D%0ADESCRIPTION%3AVenda%20meets%20Tsonga%20traditional%20wedding.%20Please%20arrive%20at%2010%3A00.%20The%20full%20programme%20will%20be%20shared%20after%2020%20February%202027.%20Enquiries%3A%20nyikoandrotondwa%40gmail.com%0D%0ABEGIN%3AVALARM%0D%0ATRIGGER%3A-P1D%0D%0AACTION%3ADISPLAY%0D%0ADESCRIPTION%3ANyiko%20%26%20Rotondwa%27s%20traditional%20wedding%20is%20tomorrow%0D%0AEND%3AVALARM%0D%0AEND%3AVEVENT%0D%0AEND%3AVCALENDAR%0D%0A" download="Nyiko-Rotondwa-wedding.ics" style="display: inline-flex; align-items: center; gap: 6px; min-height: 40px; padding: 0 14px; border: 1px solid #B89870; border-radius: 999px; color: #7A1A31; text-decoration: none; font-family: 'Marcellus SC', Georgia, serif; letter-spacing: 0.1em; font-size: 12px; background: #F6EBD9">+ Apple / Outlook</a></div></div>
           </div>
           <div style="display: grid; grid-template-columns: 40px 1fr; gap: 14px; align-items: start; padding: 16px 0; border-top: 1px solid #D8C3A0; text-align: left">
             <svg aria-hidden="true" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#7A1A31" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"></path><circle cx="12" cy="9.5" r="2.5"></circle></svg>
@@ -290,8 +290,8 @@ details:not([open]) .whenOpen{display:none;}
             <input id="rsvpName" type="text" autocomplete="name" placeholder="e.g. Thandi Mokoena" style="font: inherit; padding: 13px 14px; border: 1px solid #C2A888; border-radius: 3px; background: #F1E6D2; color: #2A0A12">
           </div>
           <div style="display: flex; flex-direction: column; gap: 6px">
-            <label for="rsvpEmail" style="font-family: 'Marcellus SC', Georgia, serif; letter-spacing: 0.14em; font-size: 14px; color: #4A0D1C">Email address (optional)</label>
-            <input id="rsvpEmail" type="email" autocomplete="email" inputmode="email" placeholder="So we can send you any updates" style="font: inherit; padding: 13px 14px; border: 1px solid #C2A888; border-radius: 3px; background: #F1E6D2; color: #2A0A12">
+            <label for="rsvpEmail" style="font-family: 'Marcellus SC', Georgia, serif; letter-spacing: 0.14em; font-size: 14px; color: #4A0D1C">Email address</label>
+            <input id="rsvpEmail" type="email" autocomplete="email" inputmode="email" placeholder="We'll email you the programme" required style="font: inherit; padding: 13px 14px; border: 1px solid #C2A888; border-radius: 3px; background: #F1E6D2; color: #2A0A12">
           </div>
           <div style="display: flex; flex-direction: column; gap: 6px">
             <label for="rsvpAttend" style="font-family: 'Marcellus SC', Georgia, serif; letter-spacing: 0.14em; font-size: 14px; color: #4A0D1C">Will you attend?</label>
@@ -341,6 +341,26 @@ details:not([open]) .whenOpen{display:none;}
           <div style="display: grid; grid-template-columns: 120px 1fr; gap: 10px; padding: 10px 0; border-top: 1px solid #D8C3A0"><span style="font-family: 'Marcellus SC', Georgia, serif; letter-spacing: 0.12em; font-size: 12px; color: #7A1A31">Reference</span><span style="color: #2A0A12; font-size: 16px; font-variant-numeric: tabular-nums">Your name</span></div>
         </div>
       </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" style="padding: 0 24px 56px; background: #E8D7BA">
+      <details style="max-width: 460px; margin: 0 auto; background: #FBF4E8; border: 1px solid #D8C3A0; border-radius: 18px; box-shadow: 0 18px 40px rgba(74,13,28,.10)">
+        <summary style="display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 22px 26px; min-height: 48px; box-sizing: border-box">
+          <span style="display: flex; flex-direction: column"><span style="font-family: 'Bodoni Moda', Georgia, serif; font-size: 24px; color: #4A0D1C">Questions &amp; answers</span><span style="font-size: 14px; color: #6A4A4F">Arrival, dress code, children, accommodation</span></span>
+          <span style="font-family: 'Marcellus SC', Georgia, serif; letter-spacing: 0.14em; font-size: 13px; white-space: nowrap; flex-shrink: 0; color: #7A1A31"><span class="whenClosed">Read &#9662;</span><span class="whenOpen">Close &#9652;</span></span>
+        </summary>
+        <div style="padding: 0 26px 26px; display: flex; flex-direction: column">
+          <div style="padding: 16px 0; border-top: 1px solid #D8C3A0"><h3 style="margin: 0 0 4px; font-family: 'Bodoni Moda', Georgia, serif; font-weight: 400; font-size: 19px; color: #4A0D1C">What time should I arrive?</h3><p style="margin: 0; color: #3E2A2E; line-height: 1.6">Guests are kindly requested to arrive at 10:00. A detailed wedding programme will be shared closer to the date.</p></div>
+          <div style="padding: 16px 0; border-top: 1px solid #D8C3A0"><h3 style="margin: 0 0 4px; font-family: 'Bodoni Moda', Georgia, serif; font-weight: 400; font-size: 19px; color: #4A0D1C">Is accommodation available nearby?</h3><p style="margin: 0; color: #3E2A2E; line-height: 1.6">Guests requiring accommodation recommendations are welcome to contact us.</p></div>
+          <div style="padding: 16px 0; border-top: 1px solid #D8C3A0"><h3 style="margin: 0 0 4px; font-family: 'Bodoni Moda', Georgia, serif; font-weight: 400; font-size: 19px; color: #4A0D1C">What is the dress code?</h3><p style="margin: 0; color: #3E2A2E; line-height: 1.6">We welcome traditional attire from any culture, provided it complements our burgundy and beige colour scheme. Please refer to the dress-code inspiration provided in our invitation.</p></div>
+          <div style="padding: 16px 0; border-top: 1px solid #D8C3A0"><h3 style="margin: 0 0 4px; font-family: 'Bodoni Moda', Georgia, serif; font-weight: 400; font-size: 19px; color: #4A0D1C">Can I bring additional guests or children?</h3><p style="margin: 0; color: #3E2A2E; line-height: 1.6">Our invitation is extended to invited guests only. Should you require special arrangements for additional guests or children, please contact the couple in advance.</p></div>
+          <div style="padding: 16px 0; border-top: 1px solid #D8C3A0"><h3 style="margin: 0 0 4px; font-family: 'Bodoni Moda', Georgia, serif; font-weight: 400; font-size: 19px; color: #4A0D1C">When will the wedding programme be available?</h3><p style="margin: 0; color: #3E2A2E; line-height: 1.6">A detailed wedding programme will be shared after 20 February 2027.</p></div>
+          <div style="padding: 16px 0; border-top: 1px solid #D8C3A0"><h3 style="margin: 0 0 4px; font-family: 'Bodoni Moda', Georgia, serif; font-weight: 400; font-size: 19px; color: #4A0D1C">What if my RSVP changes?</h3><p style="margin: 0; color: #3E2A2E; line-height: 1.6">Please notify us as soon as possible by contacting our family representatives or emailing us at <a href="mailto:nyikoandrotondwa@gmail.com" style="color: #7A1A31">nyikoandrotondwa@gmail.com</a>.</p></div>
+          <div style="padding: 16px 0; border-top: 1px solid #D8C3A0"><h3 style="margin: 0 0 4px; font-family: 'Bodoni Moda', Georgia, serif; font-weight: 400; font-size: 19px; color: #4A0D1C">Where can I get more information?</h3><p style="margin: 0; color: #3E2A2E; line-height: 1.6">For enquiries regarding parking, accommodation or any other arrangements, please contact Ses Vutomi (<a href="tel:+27796256919" style="color: #7A1A31">079 625 6919</a>), Mr Sitabule (<a href="tel:+27828455002" style="color: #7A1A31">082 845 5002</a>) or email <a href="mailto:nyikoandrotondwa@gmail.com" style="color: #7A1A31">nyikoandrotondwa@gmail.com</a>.</p></div>
+          <p style="margin: 14px 0 0; text-align: center; font-family: 'Pinyon Script', cursive; font-size: 28px; color: #7A1A31">With love, Nyiko &amp; Rotondwa</p>
+        </div>
+      </details>
     </section>
 
     <svg aria-hidden="true" width="100%" height="28" style="display: block"><rect width="50%" height="28" fill="url(#vendaBand28)"></rect><rect x="50%" width="50%" height="28" fill="url(#tsongaBand)"></rect></svg>
@@ -619,12 +639,37 @@ document.querySelectorAll('form').forEach(function(f){f.addEventListener('submit
     var how=el('rsvpHow'); if(how) how.textContent='Tap the button to send your RSVP straight to the couple.';
     send.lastChild.textContent='Send my RSVP';
   }
+  function showDone(data){
+    var form=el('rsvpForm'), done=el('rsvpDone'), first=data.name.split(/\s+/)[0];
+    var declined=data.attending.indexOf('declines')>-1;
+    [].forEach.call(form.children,function(c){ if(c!==done) c.style.display='none'; });
+    done.innerHTML='';
+    function p(txt,st){ var e=document.createElement('p'); e.textContent=txt; e.setAttribute('style','margin:0;'+(st||'')); done.appendChild(e); return e; }
+    p(declined?'RSVP received':'RSVP successfully received!',"font-family:'Bodoni Moda',Georgia,serif;font-size:26px;line-height:1.2;color:#4A0D1C");
+    if(declined){
+      p('Thank you for letting us know, '+first+'. Although you will not be able to join us, we appreciate your response and your well wishes.','line-height:1.6;color:#3E2A2E');
+    } else {
+      p('Thank you, '+first+', for confirming your attendance. We look forward to celebrating our special day with you.','line-height:1.6;color:#3E2A2E');
+      p('Further details and the wedding programme will be communicated after 20 February 2027.','line-height:1.6;color:#3E2A2E;font-size:15px');
+      var cal=document.querySelector('#details .calLinks');
+      if(cal){ var c=cal.cloneNode(true); c.style.justifyContent='center'; done.appendChild(c); }
+    }
+    p('With love,','color:#5A3A40;font-size:15px;margin-top:6px');
+    p('Nyiko & Rotondwa',"font-family:'Pinyon Script',cursive;font-size:32px;line-height:1.1;color:#7A1A31");
+    var again=document.createElement('button'); again.type='button'; again.textContent='Send an RSVP for someone else';
+    again.setAttribute('style',"margin-top:10px;background:none;border:none;min-height:44px;color:#7A1A31;text-decoration:underline;text-underline-offset:4px;cursor:pointer;font:inherit;font-size:14px");
+    again.addEventListener('click',function(){ form.reset(); syncSpouse(); done.style.display='none'; [].forEach.call(form.children,function(c){ if(c!==done) c.style.display=''; }); el('spouseNameBox').style.display='none'; el('rsvpName').focus(); });
+    done.appendChild(again);
+    done.setAttribute('style','display:flex;flex-direction:column;gap:10px;align-items:center;text-align:center;margin:0;padding:28px 20px;border-radius:12px;background:#F3E7D3;border:1px solid #D8C3A0');
+    done.setAttribute('tabindex','-1'); done.focus(); done.scrollIntoView({behavior:'smooth',block:'center'});
+  }
   send.addEventListener('click',function(e){
     var err=el('rsvpError'), done=el('rsvpDone');
     var name=v('rsvpName');
     if(!name || name.split(/\s+/).length<2){e.preventDefault(); err.textContent='Please type your name and surname.'; el('rsvpName').focus(); return;}
     var email=v('rsvpEmail');
-    if(email && !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)){e.preventDefault(); err.textContent='Please check your email address, or leave it blank.'; el('rsvpEmail').focus(); return;}
+    if((SHEET_URL||FORM_EMAIL) && !email){e.preventDefault(); err.textContent='Please add your email address, so the couple can send you the programme.'; el('rsvpEmail').focus(); return;}
+    if(email && !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)){e.preventDefault(); err.textContent='Please check your email address.'; el('rsvpEmail').focus(); return;}
     err.textContent='';
     var to=el('rsvpTo'), opt=to?to.options[to.selectedIndex]:null;
     var num=opt?opt.value:'27796256919', who=opt?opt.getAttribute('data-contact'):'Ses Vutomi';
@@ -640,11 +685,9 @@ document.querySelectorAll('form').forEach(function(f){f.addEventListener('submit
       fetch('https://formsubmit.co/ajax/'+FORM_EMAIL,{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(payload)})
       .then(function(r){return r.json();}).then(function(j){
         if(String(j.success)!=='true') throw new Error(j.message||'failed');
-        done.style.display='block';
-        done.textContent=(data.attending.indexOf('declines')>-1?'Thank you for letting us know, '+name.split(' ')[0]+'. You will be missed.':'Thank you, '+name.split(' ')[0]+'! Your RSVP has been received. We can\'t wait to celebrate with you.');
-        el('rsvpForm').reset(); syncSpouse();
+        showDone(data);
       }).catch(function(){
-        err.textContent='Your RSVP could not be sent. Please check your connection and try again, or contact one of the numbers below.';
+        err.textContent='Sorry, your RSVP was not saved. Please check your internet connection and tap Send my RSVP again. If it still does not work, please contact one of the numbers below.';
       }).then(function(){send.removeAttribute('aria-busy'); send.style.opacity='1';});
       return;
     }
@@ -652,12 +695,11 @@ document.querySelectorAll('form').forEach(function(f){f.addEventListener('submit
       e.preventDefault();
       if(send.getAttribute('aria-busy')==='true') return;
       send.setAttribute('aria-busy','true'); send.style.opacity='0.6';
-      fetch(SHEET_URL,{method:'POST',mode:'no-cors',body:new URLSearchParams(data)}).then(function(){
-        done.style.display='block';
-        done.textContent=(data.attending.indexOf('declines')>-1?'Thank you for letting us know, '+name.split(' ')[0]+'. You will be missed.':'Thank you, '+name.split(' ')[0]+'! Your RSVP has been received. We can\'t wait to celebrate with you.');
-        el('rsvpForm').reset(); syncSpouse();
+      fetch(SHEET_URL,{method:'POST',body:new URLSearchParams(data)}).then(function(r){return r.json();}).then(function(j){
+        if(!j||j.ok!==true) throw new Error('not saved');
+        showDone(data);
       }).catch(function(){
-        err.textContent='Your RSVP could not be sent. Please check your connection and try again, or contact the number below.';
+        err.textContent='Sorry, your RSVP was not saved. Please check your internet connection and tap Send my RSVP again. If it still does not work, please contact one of the numbers below.';
       }).then(function(){send.removeAttribute('aria-busy'); send.style.opacity='1';});
       return;
     }
